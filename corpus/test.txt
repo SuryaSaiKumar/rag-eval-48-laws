@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "question": "What is the first law of power?",
+    "answer": "Never Outshine the Master."
+  },
+  {
+    "id": 2,
+    "question": "What is the historical example for Law 1 (Never Outshine the Master)?",
+    "answer": "Nicolas Fouquet, Louis XIV's finance minister, threw a lavish party at Vaux-le-Vicomte in 1661 to impress the young king. The splendor of his estate outshone the Sun King himself, making Louis feel eclipsed. Fouquet was arrested weeks later on trumped-up charges and imprisoned for the rest of his life. His ambition to display his brilliance destroyed him because he made his master feel inferior."
+  },
+  {
+    "id": 3,
+    "question": "What is the key lesson of Law 1 (Never Outshine the Master)?",
+    "answer": "Always make your superiors feel superior. Display modesty and deference; let them take credit for your ideas. If you dim their light, they will see you as a threat and move against you. The 'Key to Mastery' is to make your accomplishments appear as extensions of the master's own greatness."
+  },
+  {
+    "id": 4,
+    "question": "What is the second law of power?",
+    "answer": "Never Put Too Much Trust in Friends; Learn How to Use Enemies."
+  },
+  {
+    "id": 5,
+    "question": "What is the historical example for Law 2 (Use Enemies)?",
+    "answer": "Michael III of Byzantium was saved from a plot by a young Basil, a stable-hand whom Michael later elevated, and Bardas, his uncle. Yet Basil, once a trusted friend, eventually murdered Michael in his sleep and seized the throne. Meanwhile, Emperor Sung of China employed his defeated enemy Chao as a trusted general — the enemy had everything to prove by loyalty, while the friend had nothing to lose. Sung's dynasty thrived using a former foe."
+  },
+  {
+    "id": 6,
+    "question": "What is the key lesson of Law 2 (Use Enemies)?",
+    "answer": "Friends envy you in secret and expect gratitude; enemies who owe you their position will work harder to prove loyalty because they must constantly justify your trust. Hiring a skilled enemy is often safer than promoting a friend, and you keep a wary eye on a known rival."
+  },
+  {
+    "id": 7,
+    "question": "What is the third law of power?",
+    "answer": "Conceal Your Intentions."
+  },
+  {
+    "id": 8,
+    "question": "What is the historical example for Law 3 (Conceal Your Intentions)?",
+    "answer": "Otto von Bismarck, as a Prussian delegate to the Frankfurt Diet in 1850, publicly praised the Austrian delegates and toasted Austria's leadership while secretly plotting Prussian supremacy over Germany. By lulling Austria into complacency for years, he positioned Prussia to strike decisively in 1866 and unify Germany under Prussian control. His hidden agenda was undetectable until victory was certain."
+  },
+  {
+    "id": 9,
+    "question": "What is the key lesson of Law 3 (Conceal Your Intentions)?",
+    "answer": "Keep people off-balance by never revealing the purpose behind your actions. If they have no clue what you are after, they cannot prepare a defense. Use false sincerity, red herrings, and noble gestures to mask your real goals until they are achieved."
+  },
+  {
+    "id": 10,
+    "question": "What is the fourth law of power?",
+    "answer": "Always Say Less Than Necessary."
+  },
+  {
+    "id": 11,
+    "question": "What is the historical example for Law 4 (Say Less Than Necessary)?",
+    "answer": "The 17th-century French writer La Rochefoucauld observed that silence is the most perfect expression of scorn and that people who talk too much inevitably reveal their weaknesses. In his memoirs he noted that Louis XIV mastered the royal art of the short, ambiguous reply — by saying less, the king made others anxious and kept the upper hand in every exchange. Garrulous courtiers, by contrast, exposed themselves and lost influence."
+  },
+  {
+    "id": 12,
+    "question": "What is the key lesson of Law 4 (Say Less Than Necessary)?",
+    "answer": "The more you say, the more likely you are to say something foolish. Powerful people impress and intimidate by saying less; their brevity makes others hang on their words and reveals nothing about their intentions. Control your tongue, and you control the situation."
+  },
+  {
+    "id": 13,
+    "question": "What is the fifth law of power?",
+    "answer": "So Much Depends on Reputation; Guard It with Your Life."
+  },
+  {
+    "id": 14,
+    "question": "What is the historical example for Law 5 (Guard Your Reputation)?",
+    "answer": "The Chinese general Chuko Liang faced the Wei army across the river with an empty city and a handful of troops. Knowing his reputation for cunning, he threw open the gates and sat calmly on the walls playing a lute. The enemy general Sima Yi, fearing ambush due to Liang's legendary reputation, retreated without fighting. A reputation built over years won a battle without a single arrow."
+  },
+  {
+    "id": 15,
+    "question": "What is the key lesson of Law 5 (Guard Your Reputation)?",
+    "answer": "Reputation is the cornerstone of power; once it slips, attacks multiply. Build a solid reputation through consistent conduct, defend it fiercely, and destroy attacks on it before they take root. Your reputation alone can intimidate and win before you act."
+  },
+  {
+    "id": 16,
+    "question": "What is the sixth law of power?",
+    "answer": "Court Attention at All Cost."
+  },
+  {
+    "id": 17,
+    "question": "What is the historical example for Law 6 (Court Attention)?",
+    "answer": "P.T. Barnum mastered the art of attracting public attention through ever more outrageous stunts — from the 'Feejee Mermaid' to Jumbo the elephant. In 1835 he toured America with Joice Heth, an elderly enslaved woman he advertised as George Washington's 161-year-old former nurse. Whether believed or debunked, the spectacle generated endless press and made Barnum famous. He understood there is no such thing as bad publicity."
+  },
+  {
+    "id": 18,
+    "question": "What is the key lesson of Law 6 (Court Attention)?",
+    "answer": "Everything is judged by appearance; what is unseen counts for nothing. Never let yourself get lost in the crowd or forgotten. Create an air of mystery, use dramatic gestures and spectacles, and keep yourself constantly in the public eye. Attention is the currency of power."
+  },
+  {
+    "id": 19,
+    "question": "What is the seventh law of power?",
+    "answer": "Get Others to Do the Work for You, but Always Take the Credit."
+  },
+  {
+    "id": 20,
+    "question": "What is the historical example for Law 7 (Take the Credit)?",
+    "answer": "Nikola Tesla worked for Thomas Edison, redesigning Edison's inefficient motors and generators. Edison promised Tesla $50,000 for the work, then reneged and took credit for the improved designs himself, cementing his image as America's greatest inventor. Tesla died poor and largely forgotten, while Edison's name — built partly on others' labor — became synonymous with genius. Edison's genius lay as much in exploiting talent as in inventing."
+  },
+  {
+    "id": 21,
+    "question": "What is the key lesson of Law 7 (Take the Credit)?",
+    "answer": "Use the wisdom, knowledge, and legwork of others to further your own cause. Not only will this conserve your time and energy, it will give you a godlike aura of efficiency and speed. In the end your helpers will be forgotten, and you will be remembered for the accomplishment."
+  },
+  {
+    "id": 22,
+    "question": "What is the eighth law of power?",
+    "answer": "Make Other People Come to You; Use Bait if Necessary."
+  },
+  {
+    "id": 23,
+    "question": "What is the historical example for Law 8 (Make Them Come to You)?",
+    "answer": "During the warring-states era, the Chinese general Chuko Liang lured the Wei commander Sima Yi into pursuing him across difficult terrain. Rather than chase the enemy, Liang made himself the bait — offering tantalizing signs of retreat and weakness until Sima Yi overextended his supply lines and fell into a prepared trap. Whoever stays on the defensive ground controls the battle; the aggressor who must pursue abandons the advantage."
+  },
+  {
+    "id": 24,
+    "question": "What is the key lesson of Law 8 (Make Them Come to You)?",
+    "answer": "When you force the other person to act, you are the one in control. Instead of chasing opponents, bait them and make them come to you. It is always better to make your opponent come to you, abandoning his own plans in the process, than to go to him and fall into his trap."
+  },
+  {
+    "id": 25,
+    "question": "What is the ninth law of power?",
+    "answer": "Win Through Your Actions, Never Through Argument."
+  },
+  {
+    "id": 26,
+    "question": "What is the historical example for Law 9 (Actions Over Words)?",
+    "answer": "Michelangelo, commissioned to sculpt a colossal statue of David, faced criticism from the Florentine committee over his slow progress. Rather than argue, he let his work speak: when the 17-foot David was unveiled in 1504, the sheer magnificence of the marble silenced every critic instantly. The statue became the symbol of Florence itself, and no verbal defense could have matched the power of that demonstration."
+  },
+  {
+    "id": 27,
+    "question": "What is the key lesson of Law 9 (Actions Over Words)?",
+    "answer": "Any momentary triumph you think you have gained through argument is really a Pyrrhic victory. The resentment and ill will you stir up is stronger and lasts longer than any momentary change of opinion. Demonstrate, do not explicate; your actions are more eloquent and lasting than words."
+  },
+  {
+    "id": 28,
+    "question": "What is the tenth law of power?",
+    "answer": "Infection: Avoid the Unhappy and Unlucky."
+  },
+  {
+    "id": 29,
+    "question": "What is the historical example for Law 10 (Avoid the Unhappy and Unlucky)?",
+    "answer": "Lola Montez, the dancer who became the mistress of King Ludwig I of Bavaria, brought scandal and revolution in her wake — Ludwig was forced to abdicate in 1848. Green traces similar 'infectious' figures through history: the gambler who drags patrons into ruin, the depressive who poisons every room. Associating with such people transfers their misfortune to you like a disease."
+  },
+  {
+    "id": 30,
+    "question": "What is the key lesson of Law 10 (Avoid the Unhappy and Unlucky)?",
+    "answer": "Emotional states are as infectious as diseases. You can die from someone else's misery — the chronically unhappy infect you with their problems, their drama, and their fate. Associate with the happy and fortunate instead; you will share in the prosperity and pleasure they generate."
+  },
+  {
+    "id": 31,
+    "question": "What is the eleventh law of power?",
+    "answer": "Learn to Keep People Dependent on You."
+  },
+  {
+    "id": 32,
+    "question": "What is the historical example for Law 11 (Keep People Dependent)?",
+    "answer": "The Ottoman sultans surrounded themselves with servants recruited as children and raised entirely within the palace — men who owed everything to the sultan and could exist nowhere outside his service. Unlike nobles with independent lands and loyalties, these dependents had no power base of their own, making them utterly reliable. Similarly, the Medicis built a web of clients across Florence who depended on their patronage, creating loyalty no army could enforce."
+  },
+  {
+    "id": 33,
+    "question": "What is the key lesson of Law 11 (Keep People Dependent)?",
+    "answer": "To maintain your independence you must always be needed and wanted. The more people depend on you, the more freedom and power you have. Make yourself the only source of something others need, and they will be afraid to lose you. But never teach them so much that they can do without you."
+  },
+  {
+    "id": 34,
+    "question": "What is the twelfth law of power?",
+    "answer": "Use Selective Honesty and Generosity to Disarm Your Victim."
+  },
+  {
+    "id": 35,
+    "question": "What is the historical example for Law 12 (Selective Honesty)?",
+    "answer": "Count Lustig, the legendary con artist, sold the Eiffel Tower twice in 1925 by posing as a government official. He first won over the scrap-metal dealer André Poisson with a fabricated tale of corruption and a small, seemingly candid confession of his own 'struggles' — an act of selective honesty that made Poisson trust him completely. One sincere gesture can cover the tracks of a dozen lies."
+  },
+  {
+    "id": 36,
+    "question": "What is the key lesson of Law 12 (Selective Honesty)?",
+    "answer": "A single honest gesture can help capture the good will and trust of even the most suspicious people. The key is calculating the moment of honesty: give before you take, and the gift disarms. Judged by appearances, your honesty will be honored — and your dishonesty will slip by unnoticed."
+  },
+  {
+    "id": 37,
+    "question": "What is the thirteenth law of power?",
+    "answer": "When Asking for Help, Appeal to People's Self-Interest, Never to Their Mercy or Gratitude."
+  },
+  {
+    "id": 38,
+    "question": "What is the historical example for Law 13 (Appeal to Self-Interest)?",
+    "answer": "The Florentine banker Giovanni di Bicci de' Medici advised his sons: when asking a favor, never remind the person of what you did for them in the past. Gratitude is a fleeting sentiment easily forgotten, but self-interest endures. The Medici built their banking empire by always framing requests in terms of mutual profit, never obligation — and their allies stayed loyal as long as loyalty paid."
+  },
+  {
+    "id": 39,
+    "question": "What is the key lesson of Law 13 (Appeal to Self-Interest)?",
+    "answer": "If you need to turn to an ally for help, do not bother to remind him of your past assistance and good deeds. He will find a way to ignore you. Instead, uncover something in your request, or in your alliance with him, that will benefit him, and emphasize it out of all proportion. He will respond enthusiastically when he sees something to be gained for himself."
+  },
+  {
+    "id": 40,
+    "question": "What is the fourteenth law of power?",
+    "answer": "Pose as a Friend, Work as a Spy."
+  },
+  {
+    "id": 41,
+    "question": "What is the historical example for Law 14 (Pose as a Friend)?",
+    "answer": "Joseph Fouché, the French statesman and spymaster, survived the regimes of Robespierre, the Directory, Napoleon, and Louis XVIII by collecting secrets through a vast network of informants disguised as friends. His casual gatherings were intelligence operations; guests revealed their loyalties over wine, and Fouché recorded everything. He never openly opposed anyone — he merely knew too much about everyone to ever be toppled."
+  },
+  {
+    "id": 42,
+    "question": "What is the key lesson of Law 14 (Pose as a Friend)?",
+    "answer": "Knowing about your rival is critical. Use spies to gather valuable information that will keep you a step ahead. Better still: play the spy yourself. In polite social encounters, learn to probe. Ask indirect questions to get people to reveal their weaknesses and intentions. There is no occasion that is not an opportunity for artful spying."
+  },
+  {
+    "id": 43,
+    "question": "What is the fifteenth law of power?",
+    "answer": "Crush Your Enemy Totally."
+  },
+  {
+    "id": 44,
+    "question": "What is the historical example for Law 15 (Crush Totally)?",
+    "answer": "The Mongol leader Genghis Khan and his generals made sure to annihilate every resisting city and army completely, leaving no force capable of regrouping for revenge. In contrast, the Chinese Sung dynasty repeatedly let defeated northern tribes withdraw intact, only to face them again as renewed threats. When the great Khan finally faced his blood brother and rival Jamuka, he had him executed rather than risk forgiveness breeding vengeance."
+  },
+  {
+    "id": 45,
+    "question": "What is the key lesson of Law 15 (Crush Totally)?",
+    "answer": "All great leaders since Moses have known that a feared enemy must be crushed completely. If one ember is left alight, no matter how dimly it smolders, a fire will eventually break out. More is lost through stopping halfway than through total annihilation: the enemy will recover and seek revenge. Crush them or don't fight at all."
+  },
+  {
+    "id": 46,
+    "question": "What is the sixteenth law of power?",
+    "answer": "Use Absence to Increase Respect and Honor."
+  },
+  {
+    "id": 47,
+    "question": "What is the historical example for Law 16 (Use Absence)?",
+    "answer": "The legendary lover Giacomo Casanova understood that absence sharpens desire. When a woman began to take him for granted, he would disappear abruptly, letting her imagination rekindle his image as an irresistible catch. Once she had time to miss him, he returned to find her far more ardent than before. The more he was absent, the more he was desired."
+  },
+  {
+    "id": 48,
+    "question": "What is the key lesson of Law 16 (Use Absence)?",
+    "answer": "Too much circulation makes the price go down: the more you are seen and heard from, the more common you appear. If you are already established in a group, temporary withdrawal from it will make you more talked about, even more admired. You must learn when to leave. Create value through scarcity, and return only when your absence has made hearts grow fonder."
+  },
+  {
+    "id": 49,
+    "question": "What is the seventeenth law of power?",
+    "answer": "Keep Others in Suspended Terror: Cultivate an Air of Unpredictability."
+  },
+  {
+    "id": 50,
+    "question": "What is the historical example for Law 17 (Be Unpredictable)?",
+    "answer": "The knight errant Don Gonzalo Pizarro made himself dangerously unpredictable during Spain's conquest era, shifting loyalties and tactics so rapidly that no ally or enemy could plan around him. When his moods and maneuvers could not be anticipated, both the Spanish court and rival conquistadors had to treat him with caution and respect — uncertainty itself became his shield."
+  },
+  {
+    "id": 51,
+    "question": "What is the key lesson of Law 17 (Be Unpredictable)?",
+    "answer": "Humans are creatures of habit with an insatiable need to see familiarity in other people's actions. Your predictability gives them a sense of control. Turn the tables: be deliberately unpredictable. Behavior that seems to have no consistency or purpose will keep them off-balance, and they will wear themselves out trying to explain your moves. Taken to an extreme, this strategy can intimidate and terrorize."
+  },
+  {
+    "id": 52,
+    "question": "What is the eighteenth law of power?",
+    "answer": "Do Not Build Fortresses to Protect Yourself; Isolation Is Dangerous."
+  },
+  {
+    "id": 53,
+    "question": "What is the historical example for Law 18 (Avoid Isolation)?",
+    "answer": "The powerful Medici family of Florence stayed embedded in the city's daily life — bankers, patrons, and neighbors — drawing strength from constant contact with allies, clients, and even rivals. By contrast, the isolated Count of Olivares, favorite of Spain's Philip IV, retreated into his palace, surrounded himself with flatterers, and lost touch with the court's shifting loyalties, falling from power as completely as he had risen."
+  },
+  {
+    "id": 54,
+    "question": "What is the key lesson of Law 18 (Avoid Isolation)?",
+    "answer": "The world is dangerous and enemies are everywhere — everyone has to protect themselves. A fortress seems the safest. But isolation exposes you to more dangers than it protects you from — it cuts you off from valuable information, makes you conspicuous and an easy target. Better to circulate among people, mixing with friends and enemies alike, letting your spies gather intelligence while you appear open and trusting."
+  },
+  {
+    "id": 55,
+    "question": "What is the nineteenth law of power?",
+    "answer": "Know Who You're Dealing With; Do Not Offend the Wrong Person."
+  },
+  {
+    "id": 56,
+    "question": "What is the historical example for Law 19 (Know Your Target)?",
+    "answer": "King Henry VIII of England had a loyal minister, Cardinal Wolsey, who served him for two decades. When Wolsey failed to secure the king's annulment, Henry turned on him without mercy. Wolsey's mistake was misreading Henry: he thought their long relationship and his own past service created security, but he was dealing with a man whose pride and caprice were bottomless. He died on his way to trial, outfoxed by a man he never truly understood."
+  },
+  {
+    "id": 57,
+    "question": "What is the key lesson of Law 19 (Know Your Target)?",
+    "answer": "There are many different kinds of people in the world, and you can never assume that everyone will react to your strategies in the same way. Deceive or outmaneuver some people and they will spend the rest of their lives seeking revenge. They are wolves in lambs' clothing. Choose your victims and opponents carefully, then — never offend or deceive the wrong person."
+  },
+  {
+    "id": 58,
+    "question": "What is the twentieth law of power?",
+    "answer": "Do Not Commit to Anyone."
+  },
+  {
+    "id": 59,
+    "question": "What is the historical example for Law 20 (Do Not Commit)?",
+    "answer": "Queen Elizabeth I of England mastered the art of non-commitment, stringing along suitors from Spain, France, and her own court for decades. By remaining unmarried, she kept every suitor and rival hopeful, played them against each other, and preserved her freedom of action throughout her reign. Her throne was never tied to a foreign power's interests. Marriage, she understood, would have made her an appendage — so she married no one but her people."
+  },
+  {
+    "id": 60,
+    "question": "What is the key lesson of Law 20 (Do Not Commit)?",
+    "answer": "It is the fool who always rushes to take sides. Do not commit to any side or cause but yourself. By maintaining your independence, you become the master of others — playing people against one another, making them pursue you. Preserve your uncommitted state, and you will keep the upper hand."
+  },
+  {
+    "id": 61,
+    "question": "What is the twenty-first law of power?",
+    "answer": "Play a Sucker to Catch a Sucker; Seem Dumber Than Your Mark."
+  },
+  {
+    "id": 62,
+    "question": "What is the historical example for Law 21 (Seem Dumber)?",
+    "answer": "The con man Victor Lustig posed as a bumbling, hard-of-hearing old gentleman to put his marks at ease — no one suspected a doddering fool. He once 'sold' a money-printing machine to a greedy businessman, demonstrating it twice before vanishing with the cash, leaving behind a box that printed only blank paper. His apparent stupidity was the perfect disguise for genius-level deception."
+  },
+  {
+    "id": 63,
+    "question": "What is the key lesson of Law 21 (Seem Dumber)?",
+    "answer": "No one likes feeling stupider than the next person. The trick is to make your victims feel smart — and not just smart, but smarter than you are. Once convinced of this, they will never suspect that you may have ulterior motives. The feelings of intellectual superiority you provoke will disarm their suspicion and give you room to maneuver."
+  },
+  {
+    "id": 64,
+    "question": "What is the twenty-second law of power?",
+    "answer": "Use the Surrender Tactic: Transform Weakness into Power."
+  },
+  {
+    "id": 65,
+    "question": "What is the historical example for Law 22 (Surrender Tactic)?",
+    "answer": "The princes of Moscow under Mongol rule surrendered outwardly, paying tribute and bowing to the khan for two centuries. While seeming to submit, they quietly consolidated power, expanded their territory, and converted the tribute system into a tool of their own authority. When the Mongol grip finally loosened in 1480, Moscow was strong enough to cast off the yoke entirely and become the center of a new Russian empire. Surrender bought the time to grow strong."
+  },
+  {
+    "id": 66,
+    "question": "What is the key lesson of Law 22 (Surrender Tactic)?",
+    "answer": "When you are weaker, never fight for honor's sake; choose surrender instead. Surrender gives you time to recover, time to torment and irritate your conqueror, time to wait for his power to wane. Do not give him the satisfaction of fighting and defeating you — surrender first. By yielding, you gain the psychological advantage and position yourself to strike back later."
+  },
+  {
+    "id": 67,
+    "question": "What is the twenty-third law of power?",
+    "answer": "Concentrate Your Forces."
+  },
+  {
+    "id": 68,
+    "question": "What is the historical example for Law 23 (Concentrate Forces)?",
+    "answer": "The Mongol armies of Genghis Khan never dispersed their strength; they concentrated their horse-archers at a single decisive point on the battlefield, striking with overwhelming force before the enemy could consolidate. In contrast, the sprawling Holy Roman Empire's constant dispersal of attention across petty principalities left it perpetually weak. Focus creates intensity; intensity creates power."
+  },
+  {
+    "id": 69,
+    "question": "What is the key lesson of Law 23 (Concentrate Forces)?",
+    "answer": "Conserve your forces and energies by keeping them concentrated at their strongest point. You gain more by finding a rich mine and mining it deeper than by flitting from one shallow mine to another. Intensity defeats extensity every time. When looking for sources of power to elevate you, find the one key patron, the one single string that will make all others work in your favor."
+  },
+  {
+    "id": 70,
+    "question": "What is the twenty-fourth law of power?",
+    "answer": "Play the Perfect Courtier."
+  },
+  {
+    "id": 71,
+    "question": "What is the historical example for Law 24 (Perfect Courtier)?",
+    "answer": "Baldassare Castiglione's 'Book of the Courtier' (1528) describes the ideal courtier through the example of figures at the court of Urbino: men who mastered the delicate art of pleasing princes without seeming servile — flattering indirectly, speaking with wit, never outshining the ruler, and mediating conflicts gracefully. The perfect courtier survived and prospered by making power feel comfortable around him while quietly advancing his own position."
+  },
+  {
+    "id": 72,
+    "question": "What is the key lesson of Law 24 (Perfect Courtier)?",
+    "answer": "The laws of court politics are subtle, but they can be mastered: practice nonchalance, never seem to be working too hard; flatter indirectly; adapt your style to your master; never outshine the ruler; learn to manage your superiors by making them feel secure while you operate effectively. The perfect courtier thrives in the world of power by being all things to all people while remaining loyal to himself."
+  },
+  {
+    "id": 73,
+    "question": "What is the twenty-fifth law of power?",
+    "answer": "Re-Create Yourself."
+  },
+  {
+    "id": 74,
+    "question": "What is the historical example for Law 25 (Re-Create Yourself)?",
+    "answer": "Julius Caesar carefully crafted a public image far grander than his birth: he presented himself as a descendant of Venus, staged spectacular games to win the crowd, and wore the purple robe of kings to make himself unforgettable. In the character he created and projected, he became larger than life — and the Roman people eventually accepted his absolute rule because he had first created the role of an unchallengeable leader and then inhabited it completely."
+  },
+  {
+    "id": 75,
+    "question": "What is the key lesson of Law 25 (Re-Create Yourself)?",
+    "answer": "Do not accept the roles that society foists on you. Re-create yourself by forging a new identity, one that commands attention and never bores the audience. Incorporate dramatic devices into your public gestures and actions — your power will be enhanced and your character will seem larger than life. You are the author of your own image; write yourself a grander role and the world will cast you in it."
+  }
+]
